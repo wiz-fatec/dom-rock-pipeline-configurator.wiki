@@ -1,20 +1,21 @@
 <h1 align="center">SPRINT 02</h1>
-<h2 align="center">📅 25/03/2024 - 14/04/2024</h2>
+<h2 align="center">📅 15/04/2024 - 05/05/2024</h2>
 
 <h3 align="left">🎯Objetivos da Sprint 01:</h3>
-Desenvoler as funcionalidades para o usuário que possuirá a permissão de acesso "Landing Zone". Que envolve as funcionalidades do upload do arquivo CSV, a definição de nome, frequência e origem do arquivo, a configuração sobre as colunas do arquivo (adicioar, remover, tipo de dado da coluna, definir se pode haver dado vazio e descrição), salvar as configurações e por fim visualizar as configurações salvas na etapa "Landing Zone".
+Desenvoler as funcionalidades para o usuário que possuirá a permissão de acesso "Bronze". Que envolve as funcionalidades de visualizar as configurações feitas pela etapa "Landing Zone" disponíveis para configuração bronze. A configuração da etapa "Bronze" que consiste definição de colunas que compoem o hash e define se a coluna está válida ou não.
 <br>
 <br>
 
 <h3 align="left">✏️Diagrama de entidade e relacionamento:</h3>
 
-![Modelo Conceitual Sprint 01](https://raw.githubusercontent.com/wiz-fatec/dom-rock-pipeline-configurator/dev/img/Modelo%20Conceitual%20Sprint%2001.png)
+![Modelo Conceitual Sprint 02](https://raw.githubusercontent.com/wiz-fatec/dom-rock-pipeline-configurator/dev/img/Sprint%2002%20DER.png)
 <br>
 <h3 align="left">✏️Modelo Lógico:</h3>
 
-![Modelo Lógico Sprint 01](https://raw.githubusercontent.com/wiz-fatec/dom-rock-pipeline-configurator/dev/img/Modelo%20Lógico.png)
+![Modelo Lógico Sprint 02](https://raw.githubusercontent.com/wiz-fatec/dom-rock-pipeline-configurator/dev/img/Modelo%20Lógico%20sprint%2002.png)
 <br>
 
+(em construção)----------------------------------------------------(em construção)-------------------------------------------------------(em construção)
 <h3 align="left">🖥Protótipos de telas:</h3>
 Iniciamos na tela de listas de configurações, a qual, caso ainda não tenha nenhuma configuração salva, podemos clicar em "Registrar" para poder acessar a tela de configuração. 
 Já na tela de configuração, temos a opção de subir o arquivo clicando no botão de "Upload" e selecionando dos arquivos salvos a opção que queiramos subir para a aplicação.
