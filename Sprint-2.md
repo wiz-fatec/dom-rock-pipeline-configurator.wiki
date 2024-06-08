@@ -43,10 +43,10 @@ Após salvar o arquivo, se ele for aprovado e definido Hash, o status na tela de
 
 (em construção)
 ### 📝Conclusão da Sprint 01:
-Nesta sprint não conseguimos atender todos objetivos definidos, devido a falta de um integrante por estar debilitado. Porém as principais atividades foram atendidas com sucesso para o inicio da Pipeline na etapa Landing Zone.
-<br>Foram concluídas as ações de upload do arquivo, configuração do arquivo carregado, configuração das colunas do arquivo, persistências desses dados configurados em um banco e visualização das configurações salvas pelo usuário.
-<br>Infelizmente a ação de visualização e edição de um arquivo já configurado não foi concluída, gerando assim um desfalque visto em nosso gráfico de Burndown.
+Nesta sprint não conseguimos atender todos objetivos definidos, devido a perca de um integrante por desistência. Porém as principais atividades foram atendidas com sucesso para a Pipeline na etapa Bronze.
+<br>Foram concluídas as ações de definição das colunas que farão parte do Hash, aprovação e reprovação da coluna, persistências desses dados configurados em um banco e visualização das aprovações feitas pelo usuário.
+<br>Infelizmente a ação de visualização e edição de um arquivo já configurado na etapa Landing Zone não foi concluída, gerando assim um desfalque visto em nosso gráfico de Burndown.
 
-### 📉Burndown Sprint 01:
+### 📉Burndown Sprint 02:
 
-![Burndown Sprint 01](https://raw.githubusercontent.com/wiz-fatec/dom-rock-pipeline-configurator/dev/img/Brundown%20Sprint%2001.png)
+![Burndown Sprint 02](https://github.com/wiz-fatec/dom-rock-pipeline-configurator/blob/dev/img/Burndown%20sprint%2002.png?raw=true)
