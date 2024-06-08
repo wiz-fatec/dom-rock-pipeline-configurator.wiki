@@ -34,15 +34,13 @@ Após salvar o arquivo, se ele for aprovado e definido Hash, o status na tela de
 * Ao clicar em uma configuração já feita na etapa Landing Zone, surge este modal de resumo da configuração já feito, dando a possiblidade de aprovar e verificar quais colunas definem o Hash.
 <br>
  
-### Tela 03 - Configuração Landing Zone:
+### Tela 03 - Configuração Bronze:
 
 ![Configuração B](https://github.com/wiz-fatec/dom-rock-pipeline-configurator/blob/dev/img/Config%20Bronze.png?raw=true)
 * Possibilita a aprovação ou reprovação da configuração e definir quais colunas farão parte do código hash.
 <br>
 
-
-(em construção)
-### 📝Conclusão da Sprint 01:
+### 📝Conclusão da Sprint 02:
 Nesta sprint não conseguimos atender todos objetivos definidos, devido a perca de um integrante por desistência. Porém as principais atividades foram atendidas com sucesso para a Pipeline na etapa Bronze.
 <br>Foram concluídas as ações de definição das colunas que farão parte do Hash, aprovação e reprovação da coluna, persistências desses dados configurados em um banco e visualização das aprovações feitas pelo usuário.
 <br>Infelizmente a ação de visualização e edição de um arquivo já configurado na etapa Landing Zone não foi concluída, gerando assim um desfalque visto em nosso gráfico de Burndown.
