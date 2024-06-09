@@ -1,7 +1,7 @@
 <h1 align="center">SPRINT 02</h1>
 <h2 align="center">📅 15/04/2024 - 05/05/2024</h2>
 
-<h3 align="left">🎯Objetivos da Sprint 01:</h3>
+<h3 align="left">🎯Objetivos da Sprint 02:</h3>
 Desenvoler as funcionalidades para o usuário que possuirá a permissão de acesso "Bronze". Que envolve as funcionalidades de visualizar as configurações feitas pela etapa "Landing Zone" disponíveis para configuração bronze. A configuração da etapa "Bronze" que consiste definição de colunas que compoem o hash e define se a coluna está válida ou não.
 <br>
 <br>
