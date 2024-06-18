@@ -42,10 +42,12 @@ Na tela home do administrador temos as 4 opções mencionadas. Na tela de cadast
 ### Tela 06 - Dashboards:
 ![dashboard](https://github.com/wiz-fatec/dom-rock-pipeline-configurator/blob/dev/img/Dashboard.png?raw=true)
 <br>
+
 ### 📝Conclusão da Sprint 04:
-(em desenvolvimento)
+Nesta sprint conseguimos atender todos objetivos definidos. As principais atividades foram atendidas com sucesso para as demandas do administrador.
+Foram concluídas as ações de acesso ao perfil administrador, cadastro de empresas e usuários com suas devidas permissões, gerenciamento do log de ações dos usuários e visualização do dashboards para controle de dados.
 <br>
 
 ### 📉Burndown Sprint 04:
-(em desenvolvimento)
+![Burndown](https://github.com/wiz-fatec/dom-rock-pipeline-configurator/blob/dev/img/Burndown%204.png?raw=true)
 <br>
